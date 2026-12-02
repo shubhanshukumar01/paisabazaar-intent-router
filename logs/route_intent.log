@@ -1,0 +1,13 @@
+2026-12-02 21:31:22 | INFO | provider=ollama model=qwen3:4b-instruct-2507-q4_K_M reasoning_effort=- target=800 ms
+2026-12-02 21:31:28 | INFO | warm up done in 6354 ms
+2026-12-02 21:31:29 | INFO | query A | I need 5 lakhs urgently for a medical emergency. CIBIL score is around 760, salary 60k.
+2026-12-02 21:31:29 | INFO | query A | latency 745 ms [OK] | tokens in=188 out=54
+2026-12-02 21:31:29 | INFO | query A | {"primary_product": "PERSONAL_LOAN", "requested_amount": 500000, "credit_score_mentioned": 760, "monthly_income_mentioned": 60000, "urgency_level": "HIGH"}
+2026-12-02 21:31:30 | INFO | model picked PERSONAL_LOAN which the user rejected, switching to CREDIT_CARD
+2026-12-02 21:31:30 | INFO | query B | Looking for a lifetime free credit card with lounge access. Don't want any personal loan.
+2026-12-02 21:31:30 | INFO | query B | latency 614 ms [OK] | tokens in=172 out=40
+2026-12-02 21:31:30 | INFO | query B | {"primary_product": "CREDIT_CARD", "requested_amount": null, "credit_score_mentioned": null, "monthly_income_mentioned": null, "urgency_level": "LOW"}
+2026-12-02 21:31:30 | INFO | query C | How can I check my credit score for free without affecting it?
+2026-12-02 21:31:30 | INFO | query C | latency 573 ms [OK] | tokens in=167 out=39
+2026-12-02 21:31:30 | INFO | query C | {"primary_product": "CREDIT_SCORE", "requested_amount": null, "credit_score_mentioned": null, "monthly_income_mentioned": null, "urgency_level": "LOW"}
+2026-12-02 21:31:30 | INFO | summary | 3 queries | avg 644 ms | max 745 ms | 3/3 under 800 ms | tokens in=527 out=133
